@@ -1,0 +1,7 @@
+{
+  "name": "TelcoEats",
+  "description": "A hyper-local food delivery app for Telco Colony, Jamshedpur, featuring authentic local flavors and quick delivery.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
